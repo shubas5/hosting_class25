@@ -1,0 +1,58 @@
+.navbar{
+    text-align: center;
+    background-color: blue;
+    padding: 15px;
+    font-size: 15px;
+}
+.navbar a{
+    color: white;
+    margin: 100px;
+    text-decoration: none;
+    line-height: 10px;
+}
+.h1{
+    text-align: center;
+}
+.pic{
+    width: 500px;
+    float: right;
+}
+.he{
+    font-size: 70px;
+    font-weight: bold;
+}
+span{
+    color: green;
+}
+.button{
+    width: 150px;
+    height: 30px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    
+}
+.but{
+    color: green;
+    width: 150px;
+    height: 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.box{
+    background-color: lightgreen;
+    color: green;
+    display: inline-block;
+    padding: 2px;
+    font-size: small;
+    border-radius: 15px;
+    text-align: center;
+}
+h1 pre{
+    font-size: large;
+    color: #4f4d4d;
+    font-weight: normal;
+}
